@@ -12,7 +12,6 @@ class MedicalExpertSystem:
         self.root.geometry("700x520")
         self.root.resizable(False, False)
 
-        # Make sure the DB and tables exist even if initialize_db.py was never run
         Database().create_tables()
 
         self.engine = InferenceEngine()
